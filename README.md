@@ -6,6 +6,40 @@ AI student at FAST-NUCES exploring machine learning, computer vision, and applie
 
 ## Projects
 
+### AI-Based Intrusion Detection for Encrypted Network Traffic — Research Project
+
+🔗 GitHub Repository: https://github.com/Ru-1234/AI-Intrusion-Detection-Encrypted-Traffic
+
+Lightweight open-set intrusion detection system for encrypted (TLS/SSH) network flows, written up as a Springer Nature–style research paper.
+
+* Compact MLP encoder (7,092 parameters) with a prototype-based open-set scoring head
+* 241K cleaned encrypted-port flows from CIC-IDS-2017 and CSE-CIC-IDS2018, with temporal (not random) splits
+* Benchmarked against 7 baselines (Random Forest, XGBoost, Isolation Forest, Mahalanobis, etc.) across closed-set, leave-one-family-out and cross-dataset protocols
+* 0.38 ms per flow on a single CPU thread — 21× faster than Random Forest, 3.1× faster than XGBoost
+* Cross-dataset recalibration using 1,000 unlabeled benign flows restores ~1% false-positive rate
+* Explainable alerts with Integrated Gradients and Expected Gradients
+
+**Stack:** Python · PyTorch · scikit-learn · XGBoost · SHAP · Pandas · NumPy · LaTeX
+
+---
+
+### Air Quality Forecasting — ML Paper Reproduction & Research
+
+🔗 GitHub Repository: https://github.com/Ru-1234/Air-Quality-Forecasting-ML
+
+Reproduction and critical evaluation of a 2025 paper predicting hourly benzene levels on the UCI Air Quality dataset, written up as an IEEE conference-style paper.
+
+* Phase 1: re-implemented 10 regression models, Bayesian optimisation (Optuna), stacking, SHAP and PDP analysis
+* Found that benzene is almost an exact function of a single low-cost sensor, explaining the paper's R² = 0.9994
+* Phase 2: staged evaluation study moving the model towards realistic deployment one change at a time
+* True forecasting (1 h, 6 h, 24 h ahead) vs persistence and seasonal-naive baselines
+* Sensor-failure stress tests, fallback model, and seasonal drift with monthly retraining
+* Multi-seed results with time-ordered cross-validation
+
+**Stack:** Python · scikit-learn · XGBoost · LightGBM · CatBoost · Optuna · SHAP · Pandas · NumPy · LaTeX
+
+---
+
 ### Online News Popularity — ML & Statistical Analysis
 
 🔗 GitHub Repository: https://github.com/Ru-1234/online-news-popularity
@@ -69,35 +103,6 @@ Cross-platform service booking application built using .NET MAUI.
 
 ---
 
-### Cherry Hydration Website
-
-🔗 GitHub Repository: https://github.com/Ru-1234/Cherry-Hydration-Website
-
-Responsive multi-page website developed as a university web project.
-
-* Frontend layout and responsive design implementation
-* Multi-page navigation and UI structuring
-
-**Stack:** HTML · CSS · JavaScript
-
----
-
-### Xonix / Subway Surfers (Game Development)
-
-🔗 GitHub Repository:
-- https://github.com/Ru-1234/xonix  
-- https://github.com/Ru-1234/SUBWAY-SURFERS
-
-Arcade-style games implementing real-time interaction systems.
-
-* Collision detection and sprite animation
-* Score tracking and game loop logic
-* Real-time gameplay mechanics
-
-**Stack:** C++ · Game logic fundamentals
-
----
-
 ### Rush Hour (Assembly Project)
 
 🔗 GitHub Repository: https://github.com/Ru-1234/Rush-Hour-Taxi_assemblyLanguage
@@ -114,16 +119,17 @@ Sliding-block puzzle game implemented in x86 Assembly (Irvine32).
 
 ## Technical Stack
 
-| Domain                | Technologies                                                                                                         |
-| --------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| Programming           | Python, C++, C#                                                                                          |
-| Web / Frontend        | HTML, CSS                                                                                                            |
-| Machine Learning & AI | scikit-learn, OpenCV, YOLO11  |
-| Data Handling         | Pandas, NumPy                                                                                                        |
-| Data Science          | EDA, Feature Engineering, Regression, Classification, Statistical Testing                                            |
-| Automation / Backend  | n8n, REST APIs, Webhooks, Google Sheets, OAuth, Cron jobs                                                     |
-| Software Development  | .NET MAUI, XAML, SQLite                                                                                              |
-| Tools & Workflow      | Git, GitHub                                                                                        |
+| Domain                | Technologies                                                                         |
+| --------------------- | ------------------------------------------------------------------------------------ |
+| Programming           | Python, C++, C#, x86 Assembly                                                        |
+| Machine Learning & AI | scikit-learn, PyTorch, XGBoost, LightGBM, CatBoost, OpenCV, YOLO11                   |
+| Explainability & Tuning | SHAP, Integrated Gradients, Optuna (Bayesian optimisation)                         |
+| Data Handling         | Pandas, NumPy                                                                        |
+| Data Science          | EDA, Feature Engineering, Regression, Classification, Statistical Testing, Forecasting |
+| Automation / Backend  | n8n, REST APIs, Webhooks, Google Sheets, OAuth, Cron jobs                            |
+| Software Development  | .NET MAUI, XAML, SQLite                                                              |
+| Research & Writing    | LaTeX (IEEE, Springer Nature templates), Jupyter                                     |
+| Tools & Workflow      | Git, GitHub                                                                          |
 
 ---
 
